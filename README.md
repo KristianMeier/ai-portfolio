@@ -1,6 +1,6 @@
 # AI Portfolio
 
-Welcome to my porfolio of AI project.
+Welcome to my porfolio of AI projects.
 
 | # | Project | Repo |
 |---|---|---|
