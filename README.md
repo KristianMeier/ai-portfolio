@@ -1,6 +1,6 @@
 # AI Portfolio
 
-Twelve AI engineering projects. Each one is measured: every README has a results table and a section on what went wrong.
+Thirteen AI engineering projects. Each one is measured: every README has a results table and a section on what went wrong.
 
 | # | Project | Repo |
 |---|---|---|
@@ -16,6 +16,7 @@ Twelve AI engineering projects. Each one is measured: every README has a results
 | 10 | Fine-tuning a small model for Danish | [danish-triage-finetune](https://github.com/KristianMeier/danish-triage-finetune) |
 | 11 | Prompt injection benchmark for agents | [injectbench-dk](https://github.com/KristianMeier/injectbench-dk) |
 | 12 | Long-term memory for agents | [mneme-memory](https://github.com/KristianMeier/mneme-memory) |
+| 13 | MCP server for Danish public data | [danmark-mcp](https://github.com/KristianMeier/danmark-mcp) |
 
 ## Projects
 
@@ -78,3 +79,8 @@ Twelve AI engineering projects. Each one is measured: every README has a results
 - Stores, updates, forgets and retrieves memories across sessions
 - Handles conflicts and defends against memory poisoning
 - Available as an MCP server and evaluated against existing memory systems
+
+### 13. MCP server for Danish public data
+- Gives AI agents access to Statistics Denmark, DMI weather data and address data
+- Discover → describe → fetch tools that keep large API results small
+- Hosted remote server, published as a package and measured on 40 tasks
