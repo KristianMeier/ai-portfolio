@@ -1,22 +1,22 @@
 # AI Portfolio
 
-Thirteen AI engineering projects. Each one is measured: every README has a results table and a section on what went wrong.
+Velcome to my porfolio of AI project.
 
 | # | Project | Repo |
 |---|---|---|
-| 1 | RAG system with evaluation and re-ranking | [rag-hybrid-rerank](https://github.com/KristianMeier/rag-hybrid-rerank) |
-| 2 | Multi-agent pipeline in LangGraph | [multi-agent-failsafe](https://github.com/KristianMeier/multi-agent-failsafe) |
-| 3 | Browser agent | [browser-agent-loop](https://github.com/KristianMeier/browser-agent-loop) |
-| 4 | Eval suite with a golden dataset | [golden-eval-suite](https://github.com/KristianMeier/golden-eval-suite) |
-| 5 | MCP server from scratch for a legacy database | [mcp-legacy-bridge](https://github.com/KristianMeier/mcp-legacy-bridge) |
-| 6 | LoRA vs. prompt on one narrow task | [lora-vs-prompt](https://github.com/KristianMeier/lora-vs-prompt) |
-| 7 | Coding agent harness | [forge-coding-agent](https://github.com/KristianMeier/forge-coding-agent) |
-| 8 | Eval framework | [evalkit](https://github.com/KristianMeier/evalkit) |
-| 9 | LLM gateway | [relay-llm-gateway](https://github.com/KristianMeier/relay-llm-gateway) |
-| 10 | Fine-tuning a small model for Danish | [danish-triage-finetune](https://github.com/KristianMeier/danish-triage-finetune) |
-| 11 | Prompt injection benchmark for agents | [injectbench-dk](https://github.com/KristianMeier/injectbench-dk) |
-| 12 | Long-term memory for agents | [mneme-memory](https://github.com/KristianMeier/mneme-memory) |
-| 13 | MCP server for Danish public data | [danmark-mcp](https://github.com/KristianMeier/danmark-mcp) |
+| 1 | RAG system with evaluation and re-ranking | [https://github.com/KristianMeier/rag-hybrid-rerank](https://github.com/KristianMeier/rag-hybrid-rerank) |
+| 2 | Multi-agent pipeline in LangGraph | [https://github.com/KristianMeier/multi-agent-failsafe](https://github.com/KristianMeier/multi-agent-failsafe) |
+| 3 | Browser agent | [https://github.com/KristianMeier/browser-agent-loop](https://github.com/KristianMeier/browser-agent-loop) |
+| 4 | Eval suite with a golden dataset | [https://github.com/KristianMeier/golden-eval-suite](https://github.com/KristianMeier/golden-eval-suite) |
+| 5 | MCP server from scratch for a legacy database | [https://github.com/KristianMeier/mcp-legacy-bridge](https://github.com/KristianMeier/mcp-legacy-bridge) |
+| 6 | LoRA vs. prompt on one narrow task | [https://github.com/KristianMeier/lora-vs-prompt](https://github.com/KristianMeier/lora-vs-prompt) |
+| 7 | Coding agent harness | [https://github.com/KristianMeier/forge-coding-agent](https://github.com/KristianMeier/forge-coding-agent) |
+| 8 | Eval framework | [https://github.com/KristianMeier/evalkit](https://github.com/KristianMeier/evalkit) |
+| 9 | LLM gateway | [https://github.com/KristianMeier/relay-llm-gateway](https://github.com/KristianMeier/relay-llm-gateway) |
+| 10 | Fine-tuning a small model for Danish | [https://github.com/KristianMeier/danish-triage-finetune](https://github.com/KristianMeier/danish-triage-finetune) |
+| 11 | Prompt injection benchmark for agents | [https://github.com/KristianMeier/injectbench-dk](https://github.com/KristianMeier/injectbench-dk) |
+| 12 | Long-term memory for agents | [https://github.com/KristianMeier/mneme-memory](https://github.com/KristianMeier/mneme-memory) |
+| 13 | MCP server for Danish public data | [https://github.com/KristianMeier/danmark-mcp](https://github.com/KristianMeier/danmark-mcp) |
 
 ## Projects
 
