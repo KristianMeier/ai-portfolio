@@ -1,0 +1,80 @@
+# AI Portfolio
+
+Twelve AI engineering projects. Each one is measured: every README has a results table and a section on what went wrong.
+
+| # | Project | Repo |
+|---|---|---|
+| 1 | RAG system with evaluation and re-ranking | [rag-hybrid-rerank](https://github.com/KristianMeier/rag-hybrid-rerank) |
+| 2 | Multi-agent pipeline in LangGraph | [multi-agent-failsafe](https://github.com/KristianMeier/multi-agent-failsafe) |
+| 3 | Browser agent | [browser-agent-loop](https://github.com/KristianMeier/browser-agent-loop) |
+| 4 | Eval suite with a golden dataset | [golden-eval-suite](https://github.com/KristianMeier/golden-eval-suite) |
+| 5 | MCP server from scratch for a legacy database | [mcp-legacy-bridge](https://github.com/KristianMeier/mcp-legacy-bridge) |
+| 6 | LoRA vs. prompt on one narrow task | [lora-vs-prompt](https://github.com/KristianMeier/lora-vs-prompt) |
+| 7 | Coding agent harness | [forge-coding-agent](https://github.com/KristianMeier/forge-coding-agent) |
+| 8 | Eval framework | [evalkit](https://github.com/KristianMeier/evalkit) |
+| 9 | LLM gateway | [relay-llm-gateway](https://github.com/KristianMeier/relay-llm-gateway) |
+| 10 | Fine-tuning a small model for Danish | [danish-triage-finetune](https://github.com/KristianMeier/danish-triage-finetune) |
+| 11 | Prompt injection benchmark for agents | [injectbench-dk](https://github.com/KristianMeier/injectbench-dk) |
+| 12 | Long-term memory for agents | [mneme-memory](https://github.com/KristianMeier/mneme-memory) |
+
+## Projects
+
+### 1. RAG system with evaluation and re-ranking
+- Answers questions from a document set with source citations
+- Hybrid search (vectors + BM25) and a cross-encoder re-ranker
+- Measured with Recall@5, MRR and faithfulness
+
+### 2. Multi-agent pipeline in LangGraph
+- Planner, parallel workers and a judge write research reports
+- Timeouts, retries, iteration limits and resume from checkpoints
+- Failures can be injected on purpose and are shown on an event timeline
+
+### 3. Browser agent
+- Reaches a goal written in plain text by navigating real web pages with Playwright
+- Compact page observations, loop detection and evidence-checked answers
+- Defends against prompt injection with allowed domains and confirmation before risky actions
+
+### 4. Eval suite with a golden dataset
+- Happy paths, edge cases, adversarial prompts and real production failures
+- Coverage matrix, human review of generated cases and a calibrated AI judge
+- Runs in CI and blocks changes that break critical tests
+
+### 5. MCP server from scratch for a legacy database
+- Implements the MCP protocol by hand and is tested with the official SDK as client
+- Semantic layer translates a cryptic 2004 schema into business terms
+- SQL guard, read-only user, roles, PII masking and an audit log
+
+### 6. LoRA vs. prompt on one narrow task
+- Fine-tunes a small model for text-to-SQL with LoRA
+- Compares it fairly with the strongest possible prompt
+- Shows where LoRA wins (cost, speed) and where it loses (new question types, schema changes)
+
+### 7. Coding agent harness
+- Terminal coding agent with file tools, a Docker sandbox and permission modes
+- Context compression, sessions and undo
+- Benchmarked on SWE-bench Lite with experiments on design choices
+
+### 8. Eval framework
+- Python library and CLI for testing prompts, models and LLM systems
+- Bootstrap confidence intervals and regression checks in GitHub Actions
+- Dashboard, judge calibration and online evaluation of production traces
+
+### 9. LLM gateway
+- One OpenAI-compatible API in front of several model providers
+- Fallback, circuit breaker, caching and smart routing to cheaper models
+- Budgets, PII masking and load and chaos tests
+
+### 10. Fine-tuning a small model for Danish
+- Classifies Danish customer emails and extracts fields as JSON
+- Distillation from Claude, learning curve, DPO and quantisation
+- Compares quality, speed and price with Claude
+
+### 11. Prompt injection benchmark for agents
+- Fake environments with email, files and payments, including Danish scenarios
+- Tests seven defences against both fixed and adaptive attacks
+- Measures the trade-off between security and usefulness
+
+### 12. Long-term memory for agents
+- Stores, updates, forgets and retrieves memories across sessions
+- Handles conflicts and defends against memory poisoning
+- Available as an MCP server and evaluated against existing memory systems
